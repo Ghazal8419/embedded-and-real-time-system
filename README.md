@@ -1,22 +1,21 @@
-# embedded-and-real-time-system
-Embedded and Real-Time System
+# Embedded and Real-Time Systems
 
-Coursework, experiments, and projects for embedded systems and real-time computing.
+A collection of open-source Arduino and real-time embedded systems projects with source code, wiring diagrams for [Wokwi](https://wokwi.com/), and documentation.
 
-Arduino
+## Projects
 
-Traffic Light Control
+| Project | Description | Files |
+| :--- | :--- | :--- |
+| [Traffic-Light-Control](Arduino/Traffic-Light-Control) | Traffic light control sequence on Arduino | `sketch.ino`, `diagram.json`, `README.md` |
+| [Ultrasonic-Distance-Sensor](Arduino/Ultrasonic-Distance-Sensor) | HC-SR04 distance alert with 20 cm LED warning and Serial logging (9600 baud) | `sketch.ino`, `diagram.json`, `README.md` |
+| [Servo-Potentiometer-Control](Arduino/Servo-Potentiometer-Control) | Real-time potentiometer-to-servo control (0°–180°) with deadband filtering | `sketch.ino`, `diagram.json`, `README.md` |
 
-An Arduino Uno and Wokwi-based two-direction traffic-light simulation, including adjustable green durations, an I2C LCD countdown, and an all-red transition interval.
+## Getting Started
+1. Clone or download this repository.
+2. Open any project's `sketch.ino` in the **Arduino IDE** (select **Arduino Uno** as the board), or import `sketch.ino` + `diagram.json` into **Wokwi** to simulate it in the browser.
 
-Project files and instructions: "Arduino/Traffic-Light-Control" (Arduino/Traffic-Light-Control/README.md).
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting improvements or new projects.
 
-Repository Structure
-
-.
-├── Arduino/
-│   └── Traffic-Light-Control/
-│       ├── diagram.json
-│       ├── sketch.ino
-│       └── README.md
-└── README.md
+## License
+This project is licensed under the [MIT License](LICENSE).
